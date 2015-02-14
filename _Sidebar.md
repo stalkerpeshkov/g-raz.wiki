@@ -1,1 +1,1 @@
-Sidebar
+[social](http://vk.com/gr_so)
